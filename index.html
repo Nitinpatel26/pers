@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Birthday Priya 🎉</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="confetti"></canvas>
+
+  <div class="content">
+    <h1>🎉 Happy Birthday Priya! 🎂</h1>
+    
+
+    <div class="photo-frame">
+      <img src="images/priya3.jpg" alt="Priya photo" id="mainPhoto"/>
+    </div>
+
+    <div id="countdown" class="countdown">
+      <div><span id="days">0</span><small>Days</small></div>
+      <div><span id="hours">0</span><small>Hours</small></div>
+      <div><span id="minutes">0</span><small>Minutes</small></div>
+      <div><span id="seconds">0</span><small>Seconds</small></div>
+    </div>
+
+    <button id="surpriseBtn" class="big">Yha click Kro ❤️</button>
+
+    <div id="surprise" class="surprise hidden" aria-hidden="true">
+      <h2>Surprise for Priya 🎁</h2>
+
+      <!-- YouTube player -->
+      <div id="player"></div>
+      <div class="controls">
+        <button id="playMusic">Play Music ▶️</button>
+        <button id="pauseMusic">Pause ⏸️</button>
+      </div>
+
+      <!-- Slideshow -->
+      <div class="slideshow">
+        <img src="images/priya2.jpg" class="slide" />
+        <img src="images/5.jpg" class="slide" />
+        <img src="images/priya3.jpg" class="slide" />
+        <div class="slideshow-controls">
+          <button id="prev">Prev</button>
+          <button id="next">Next</button>
+        </div>
+      </div>
+
+      <button id="again" class="big">Celebrate Again 🎈</button>
+    </div>
+
+    <p class="signature">With love, <b>Nitin 💐</b></p>
+  </div>
+  <!-- Birthday Quotes -->
+<div class="quotes">
+  <h3>Birthday Wishes for You 🎉</h3>
+  <p id="quoteText">Click the button below for a surprise quote .😁</p>
+  <button id="newQuoteBtn">New Quote ✨</button>
+</div>
+<!-- Birthday Cake Animation -->
+<div class="cake-container">
+  <img id="cake" src="images/Celebration Cake with Colorful Candles.png" alt="Birthday Cake 🎂" />
+  <div id="candles" class="candles">
+    <div class="flame"></div>
+    <div class="flame"></div>
+    <div class="flame"></div>
+  </div>
+  <button id="cutCakeBtn" class="big">Cut the Cake ✂️</button>
+  <button id="blowCandlesBtn" class="big">Blow Candles 💨</button>
+</div>
+
+
+
+  <script src="script.js"></script>
+  <!-- YouTube IFrame API will be loaded dynamically by script.js -->
+</body>
+</html>
